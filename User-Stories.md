@@ -26,7 +26,6 @@ _Videos_
 
   Create videos
 -As a logged in user, I want to be able to post new videos.
--When I'm on the /upload page I can write and submit a new FauxTweet.
 
   Viewing 
 -As a logged in or logged out user, I want to be able to view a selection of the most recent videos.
@@ -39,3 +38,21 @@ _Videos_
 
   Deleting videos
 -As a logged in user, I want to be able to delete my videos by clicking a Delete button 
+
+
+_Playlists_
+
+  Create playlists
+-As a logged in user, I want to be able to create new playlists.
+
+  Viewing 
+-As a logged in or logged out user, I want to be able to view a selection of the most recent public playlists.
+-When I'm on the base page I can view the most recently uploaded playlists
+-As a logged in or logged out user, I want to be able to view a specific playlist
+-When I'm on the /playlists/:id page I can watch the videos in the playlist
+
+  Updating playlists
+-As a logged in user, I want to be able to edit the playlist's details by clicking an edit button
+
+  Deleting videos
+-As a logged in user, I want to be able to delete my playlists by clicking a Delete button 
